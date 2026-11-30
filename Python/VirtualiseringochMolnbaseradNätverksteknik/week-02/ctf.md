@@ -17,4 +17,4 @@ Svaret är '127.0.0.11'. Det hittar vi i 'docker-namn.txt', på rad 3 ser vi att
 Svaret är 6. Det ser vi i 'vard-c-fangst.txt'. Vi ser statistiken längst ner där det står '6 packets captured' och '6 packets received by filter' vilket pekar på att värd C fick 6 paket.
 
 # 7
-Svaret är 8472. I 'tunnel-okand.txt' kollar vi på första raden ser vi att i slutet står det 'port 8472' vilket peklar på vilken port trafiken 
+Svaret är 8472. I 'tunnel-okand.txt' kollar vi på första raden ser vi att i slutet står det 'port 8472' vilket peklar på vilken port trafiken skickas till.
